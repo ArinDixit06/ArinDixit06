@@ -1,14 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:3a1a22,100:E8536A&height=260&section=header&text=ARIN%20DIXIT&fontSize=76&fontColor=ffffff&fontAlignY=42&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20Agent%20Builder%20%C2%B7%20Google%20Cloud%20National%20Champion&descSize=17&descAlignY=66&animation=fadeIn" width="100%" alt="header"/>
+<!-- FOX: pixel art made purely from coloured emoji squares. Transparent gaps, so it looks right on light and dark themes. -->
+<div align="center">
+&#12288;⬛&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;⬛&#12288;<br/>
+&#12288;🟧🟧&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;🟧🟧&#12288;<br/>
+&#12288;🟧🟥🟧&#12288;&#12288;&#12288;&#12288;&#12288;🟧🟥🟧&#12288;<br/>
+&#12288;🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧&#12288;<br/>
+🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧<br/>
+🟧🟧⬛🟧🟧🟧🟧🟧🟧🟧⬛🟧🟧<br/>
+🟧⬜🟧🟧🟧⬜⬜⬜🟧🟧🟧⬜🟧<br/>
+&#12288;⬜⬜🟧⬜⬜⬜⬜⬜🟧⬜⬜&#12288;<br/>
+&#12288;&#12288;⬜⬜⬜⬜⬛⬜⬜⬜⬜&#12288;&#12288;<br/>
+&#12288;&#12288;&#12288;⬜⬜⬜⬜⬜⬜⬜&#12288;&#12288;&#12288;<br/>
+&#12288;&#12288;&#12288;&#12288;&#12288;⬜⬜⬜&#12288;&#12288;&#12288;&#12288;&#12288;
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=transparent&color=E8536A&height=110&section=header&text=ARIN%20DIXIT&fontSize=60&fontColor=E8536A&fontAlignY=55&animation=twinkling" width="100%" alt="Arin Dixit"/>
 
 <a href="https://github.com/ArinDixit06">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=E8536A&center=true&vCenter=true&width=760&height=45&lines=%3E+building+agentic+AI+systems;%3E+Google+Cloud+Agentic+Premier+League+%E2%80%94+National+Champion;%3E+shipping+CLI+agents+to+npm;%3E+civic+tech+%C2%B7+LLM+orchestration+%C2%B7+full-stack;%3E+let%27s+build+something+that+matters" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=800&color=E8536A&center=true&vCenter=true&width=780&height=45&lines=%F0%9F%A6%8A+clever+%C2%B7+quick+%C2%B7+always+building;AI+%2F+ML+Engineer+%C2%B7+Agent+Builder;Google+Cloud+Agentic+Premier+League+%E2%80%94+National+Champion;shipping+CLI+agents+to+npm;civic+tech+%C2%B7+LLM+orchestration+%C2%B7+full-stack" alt="typing"/>
 </a>
 
-<br/>
+<sub><i>If I weren't human, I'd be a fox: curious, adaptable, fast on its feet, and best when it's solving something clever.</i></sub>
 
-<!-- live counters: all pulled from GitHub / npm on every load -->
+<br/><br/>
+
+<!-- live counters: pulled from GitHub / npm on every load -->
 <img src="https://img.shields.io/github/followers/ArinDixit06?style=for-the-badge&logo=github&logoColor=white&color=E8536A&labelColor=0d1117" alt="followers"/>
 <img src="https://img.shields.io/npm/dt/coder-agent?style=for-the-badge&logo=npm&logoColor=white&label=coder-agent%20downloads&color=E8536A&labelColor=0d1117" alt="coder-agent downloads"/>
 <img src="https://img.shields.io/npm/dt/groq-agent?style=for-the-badge&logo=npm&logoColor=white&label=groq-agent%20downloads&color=E8536A&labelColor=0d1117" alt="groq-agent downloads"/>
@@ -42,11 +59,12 @@
 
 ```python
 class Arin:
-    role      = "3rd-year B.Tech CSE (AI/ML)"
-    school    = "K.R. Mangalam University"
-    based_in  = "Gurugram, India 🇮🇳"
-    building  = ["AI agents", "civic tech", "dev tools"]
-    habit     = "PRD first, code second"
+    spirit_animal = "🦊 fox"
+    role          = "3rd-year B.Tech CSE (AI/ML)"
+    school        = "K.R. Mangalam University"
+    based_in      = "Gurugram, India 🇮🇳"
+    building      = ["AI agents", "civic tech", "dev tools"]
+    habit         = "PRD first, code second"
 
     def motto(self):
         return "Ship it. Then make it better. ✨"
@@ -196,14 +214,14 @@ A Flutter **Android overlay task app**: a floating dot bubble that expands into 
 
 <div align="center">
 
-<!-- every card below is generated from your GitHub username at load time. Nothing is typed in by hand. -->
+<!-- every card below is generated from your GitHub username at load time, with transparent backgrounds -->
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ArinDixit06&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E8536A&icon_color=E8536A&text_color=c9d1d9&ring_color=E8536A&count_private=true&include_all_commits=true&cache_seconds=21600" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArinDixit06&layout=compact&hide_border=true&bg_color=0d1117&title_color=E8536A&text_color=c9d1d9&langs_count=8&cache_seconds=21600" alt="Top languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ArinDixit06&show_icons=true&hide_border=true&theme=transparent&title_color=E8536A&icon_color=E8536A&text_color=8b949e&ring_color=E8536A&count_private=true&include_all_commits=true&cache_seconds=21600" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArinDixit06&layout=compact&hide_border=true&theme=transparent&title_color=E8536A&text_color=8b949e&langs_count=8&cache_seconds=21600" alt="Top languages"/>
 
 <br/>
 
-<img height="170" src="https://streak-stats.demolab.com?user=ArinDixit06&hide_border=true&background=0d1117&ring=E8536A&fire=E8536A&currStreakLabel=E8536A&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub streak"/>
+<img height="170" src="https://streak-stats.demolab.com?user=ArinDixit06&hide_border=true&background=00000000&ring=E8536A&fire=E8536A&currStreakLabel=E8536A&sideLabels=8b949e&currStreakNum=8b949e&sideNums=8b949e&dates=8b949e" alt="GitHub streak"/>
 
 <br/>
 
@@ -211,7 +229,7 @@ A Flutter **Android overlay task app**: a floating dot bubble that expands into 
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArinDixit06&bg_color=0d1117&color=E8536A&line=E8536A&point=ffffff&area=true&area_color=E8536A&hide_border=true" alt="Contribution graph" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArinDixit06&bg_color=00000000&color=E8536A&line=E8536A&point=E8536A&area=true&area_color=E8536A&hide_border=true" alt="Contribution graph" width="100%"/>
 
 </div>
 
@@ -236,9 +254,7 @@ A Flutter **Android overlay task app**: a floating dot bubble that expands into 
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60" alt="wave"/>
 
-### *Build things that matter. Ship them. Then make them better.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8536A,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
+### *Build things that matter. Ship them. Then make them better.* 🦊
 
 </div>
 
