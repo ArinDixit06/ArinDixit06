@@ -1,41 +1,65 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:E8536A&height=220&section=header&text=Arin%20Dixit&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20Agent%20Builder%20%C2%B7%20Google%20Cloud%20Champion&descSize=18&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:3a1a22,100:E8536A&height=260&section=header&text=ARIN%20DIXIT&fontSize=76&fontColor=ffffff&fontAlignY=42&desc=AI%20%2F%20ML%20Engineer%20%C2%B7%20Agent%20Builder%20%C2%B7%20Google%20Cloud%20National%20Champion&descSize=17&descAlignY=66&animation=fadeIn" width="100%" alt="header"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=E8536A&center=true&vCenter=true&width=700&lines=Building+agentic+AI+systems+%F0%9F%A4%96;Google+Cloud+Agentic+Premier+League+%E2%80%94+National+Champion+%F0%9F%8F%86;Shipping+CLI+agents+with+44%2C000%2B+npm+downloads+%F0%9F%93%A6;Civic+tech+%C2%B7+LLM+orchestration+%C2%B7+Full-stack+%E2%9A%A1" alt="Typing SVG" />
+<a href="https://github.com/ArinDixit06">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=800&color=E8536A&center=true&vCenter=true&width=760&height=45&lines=%3E+building+agentic+AI+systems;%3E+Google+Cloud+Agentic+Premier+League+%E2%80%94+National+Champion;%3E+shipping+CLI+agents+to+npm;%3E+civic+tech+%C2%B7+LLM+orchestration+%C2%B7+full-stack;%3E+let%27s+build+something+that+matters" alt="typing"/>
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-arin--nu.vercel.app-E8536A?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117)](https://arin-nu.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-arindixit-E8536A?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d1117)](https://linkedin.com/in/arindixit)
-[![Email](https://img.shields.io/badge/Email-Say%20Hello-E8536A?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:id2013663@gmail.com)
+<!-- live counters: all pulled from GitHub / npm on every load -->
+<img src="https://img.shields.io/github/followers/ArinDixit06?style=for-the-badge&logo=github&logoColor=white&color=E8536A&labelColor=0d1117" alt="followers"/>
+<img src="https://img.shields.io/npm/dt/coder-agent?style=for-the-badge&logo=npm&logoColor=white&label=coder-agent%20downloads&color=E8536A&labelColor=0d1117" alt="coder-agent downloads"/>
+<img src="https://img.shields.io/npm/dt/groq-agent?style=for-the-badge&logo=npm&logoColor=white&label=groq-agent%20downloads&color=E8536A&labelColor=0d1117" alt="groq-agent downloads"/>
+<img src="https://komarev.com/ghpvc/?username=ArinDixit06&label=Profile%20Views&style=for-the-badge&color=E8536A&labelColor=0d1117" alt="profile views"/>
 
-<img src="https://komarev.com/ghpvc/?username=ArinDixit06&label=Profile%20Views&color=E8536A&style=flat-square&labelColor=0d1117" alt="Profile views"/>
+<br/><br/>
+
+<a href="https://arin-nu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-E8536A?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://linkedin.com/in/arindixit"><img src="https://img.shields.io/badge/LinkedIn-E8536A?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:id2013663@gmail.com"><img src="https://img.shields.io/badge/Email-E8536A?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+<sub><b>
+<a href="#-highlights">Highlights</a> &nbsp;·&nbsp;
+<a href="#-featured-projects">Projects</a> &nbsp;·&nbsp;
+<a href="#-tech-stack">Stack</a> &nbsp;·&nbsp;
+<a href="#-live-github-stats">Stats</a> &nbsp;·&nbsp;
+<a href="#-recent-activity">Activity</a>
+</b></sub>
 
 </div>
 
 ---
 
-## 👋 &nbsp;Hey, I'm Arin
+## 👋 &nbsp;About Me
+
+<table>
+<tr>
+<td width="55%" valign="top">
 
 ```python
 class Arin:
-    def __init__(self):
-        self.role      = "3rd-year B.Tech CSE (AI/ML) @ K.R. Mangalam University"
-        self.location  = "Gurugram, India 🇮🇳"
-        self.currently = ["building AI agents", "writing open-source Python by hand", "shipping side projects"]
-        self.loves     = ["agentic AI", "LLM orchestration", "civic tech", "clean architecture"]
-        self.fun_fact  = "I write the PRD before I write the first line of code."
+    role      = "3rd-year B.Tech CSE (AI/ML)"
+    school    = "K.R. Mangalam University"
+    based_in  = "Gurugram, India 🇮🇳"
+    building  = ["AI agents", "civic tech", "dev tools"]
+    habit     = "PRD first, code second"
 
-    def say_hi(self):
-        return "Let's build something that matters. ✨"
+    def motto(self):
+        return "Ship it. Then make it better. ✨"
 ```
 
-<div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380" alt="coding gif"/>
-</div>
+</td>
+<td width="45%" align="center" valign="middle">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="coding"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -43,12 +67,19 @@ class Arin:
 
 <div align="center">
 
-| 🥇 | **Google Cloud Agentic Premier League — National Champion** <br/> Top 5 of 3,000+ participants · Finale at Google Ananta, Bengaluru |
+| | |
 |:-:|:--|
-| 🌏 | **Google Meet the Builders — APAC Top 1,000** <br/> Selected for **InfraWatch** |
-| 🥈 | **Hacktoberfest 2026 Hack Day — Runner-Up** <br/> K.R. Mangalam University · Powered by MLH, DigitalOcean as infra partner |
-| 📦 | **coder-agent — 44,000+ npm downloads** <br/> Open-source CLI coding agent |
-| 🧪 | **AI Innovation Accelerator** <br/> Certificate of Appreciation at ProcurAI Technologies |
+| 🥇 | **Google Cloud Agentic Premier League: National Champion**<br/>Top 5 of 3,000+ participants · Finale at Google Ananta, Bengaluru |
+| 🌏 | **Google Meet the Builders: APAC Top 1,000**<br/>Selected for **InfraWatch** |
+| 🥈 | **Hacktoberfest 2026 Hack Day: Runner-Up**<br/>K.R. Mangalam University · MLH, with DigitalOcean as infra partner |
+| 🧪 | **"The AI Innovation Accelerator"**<br/>Certificate of Appreciation, ProcurAI Technologies |
+
+<br/>
+
+<a href="https://www.npmjs.com/package/coder-agent"><img src="https://img.shields.io/npm/dw/coder-agent?style=flat-square&label=coder-agent%20weekly&color=E8536A&labelColor=0d1117" alt="coder-agent weekly"/></a>
+<a href="https://www.npmjs.com/package/coder-agent"><img src="https://img.shields.io/npm/v/coder-agent?style=flat-square&label=coder-agent&color=E8536A&labelColor=0d1117" alt="coder-agent version"/></a>
+<a href="https://www.npmjs.com/package/groq-agent"><img src="https://img.shields.io/npm/dw/groq-agent?style=flat-square&label=groq-agent%20weekly&color=E8536A&labelColor=0d1117" alt="groq-agent weekly"/></a>
+<a href="https://www.npmjs.com/package/groq-agent"><img src="https://img.shields.io/npm/v/groq-agent?style=flat-square&label=groq-agent&color=E8536A&labelColor=0d1117" alt="groq-agent version"/></a>
 
 </div>
 
@@ -61,7 +92,7 @@ class Arin:
 <td width="50%" valign="top">
 
 ### 🏙️ InfraWatch
-Civic complaint **jurisdiction-mapping** app. Snap a photo of the problem, and Gemini Vision figures out who is responsible for fixing it.
+Civic complaint **jurisdiction-mapping** app. Snap a photo of the problem and Gemini Vision works out who is responsible for fixing it.
 
 `React Native` `Expo` `Gemini 2.5 Flash Vision`
 
@@ -86,7 +117,7 @@ Detects when an ML model's data distribution starts to **drift**, using statisti
 </td>
 <td width="50%" valign="top">
 
-### 🤖 coder-agent & groq-agent
+### 🤖 coder-agent &amp; groq-agent
 Published **npm CLI coding agents** with context pruning, token-budget scheduling and closed-loop self-healing.
 
 `Node.js` `Gemini` `Groq API` `npm`
@@ -114,7 +145,7 @@ A Flutter **Android overlay task app**: a floating dot bubble that expands into 
 </table>
 
 <div align="center">
-  <sub>⭐ More on my <a href="https://arin-nu.vercel.app">portfolio</a> and in my <a href="https://github.com/ArinDixit06?tab=repositories">repositories</a></sub>
+  <sub>⭐ See everything on my <a href="https://arin-nu.vercel.app">portfolio</a> or in <a href="https://github.com/ArinDixit06?tab=repositories">repositories</a></sub>
 </div>
 
 ---
@@ -161,39 +192,35 @@ A Flutter **Android overlay task app**: a floating dot bubble that expands into 
 
 ---
 
-## 📊 &nbsp;GitHub Stats
+## 📊 &nbsp;Live GitHub Stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ArinDixit06&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E8536A&icon_color=E8536A&text_color=c9d1d9&ring_color=E8536A&count_private=true" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArinDixit06&layout=compact&hide_border=true&bg_color=0d1117&title_color=E8536A&text_color=c9d1d9" alt="Top languages"/>
+<!-- every card below is generated from your GitHub username at load time. Nothing is typed in by hand. -->
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ArinDixit06&show_icons=true&hide_border=true&bg_color=0d1117&title_color=E8536A&icon_color=E8536A&text_color=c9d1d9&ring_color=E8536A&count_private=true&include_all_commits=true&cache_seconds=21600" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArinDixit06&layout=compact&hide_border=true&bg_color=0d1117&title_color=E8536A&text_color=c9d1d9&langs_count=8&cache_seconds=21600" alt="Top languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=ArinDixit06&hide_border=true&background=0d1117&ring=E8536A&fire=E8536A&currStreakLabel=E8536A&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub streak" height="170"/>
+<img height="170" src="https://streak-stats.demolab.com?user=ArinDixit06&hide_border=true&background=0d1117&ring=E8536A&fire=E8536A&currStreakLabel=E8536A&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" alt="GitHub streak"/>
 
 <br/>
 
 <img src="https://github-profile-trophy.vercel.app/?username=ArinDixit06&theme=onedark&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies"/>
 
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ArinDixit06&bg_color=0d1117&color=E8536A&line=E8536A&point=ffffff&area=true&area_color=E8536A&hide_border=true" alt="Contribution graph" width="100%"/>
+
 </div>
 
 ---
 
-## 🔥 &nbsp;Contribution Graph
+## ⚡ &nbsp;Recent Activity
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ArinDixit06&bg_color=0d1117&color=E8536A&line=E8536A&point=ffffff&area=true&area_color=E8536A&hide_border=true" alt="Contribution graph" width="100%"/>
-</div>
-
----
-
-## 🎯 &nbsp;Currently
-
-- 🔭 Building **AgentDesk**, a desktop app around my CLI coding agents
-- 🌱 Starting my **open-source journey**, writing Python by hand
-- 🧩 Exploring **agentic AI pipelines** for small businesses
-- 📚 Sharpening **DSA** and shipping every week
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
 
 ---
 
@@ -203,35 +230,40 @@ A Flutter **Android overlay task app**: a floating dot bubble that expands into 
   <img src="https://raw.githubusercontent.com/ArinDixit06/ArinDixit06/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" width="100%"/>
 </div>
 
-> 💡 The snake needs a one-time GitHub Action. Setup is explained at the bottom of this file.
-
 ---
 
 <div align="center">
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60" alt="wave"/>
 
-### *"Build things that matter. Ship them. Then make them better."*
+### *Build things that matter. Ship them. Then make them better.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8536A,100:0d1117&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8536A,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
 
 <!--
-SNAKE SETUP (delete this comment after setting up):
-1. Create a file in your profile repo: .github/workflows/snake.yml
-2. Paste this:
+SETUP (delete this comment when done)
 
-name: Generate Snake
+Create .github/workflows/readme-live.yml in your ArinDixit06/ArinDixit06 repo:
+
+name: Update README
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
-  generate:
+  activity:
     runs-on: ubuntu-latest
-    permissions:
-      contents: write
+    steps:
+      - uses: jamesgeorge007/github-activity-readme@master
+        with:
+          MAX_LINES: 6
+          COMMIT_MSG: "chore: refresh activity"
+  snake:
+    runs-on: ubuntu-latest
     steps:
       - uses: Platane/snk/svg-only@v3
         with:
@@ -241,5 +273,6 @@ jobs:
         with:
           branch: output
           folder: dist
-3. Run the workflow once from the Actions tab.
+
+Then run it once from the Actions tab.
 -->
