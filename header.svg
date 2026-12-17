@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Arin Dixit - hawk header">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF8A5B"/>
+      <stop offset="0.55" stop-color="#E8536A"/>
+      <stop offset="1" stop-color="#A8294A"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E8536A"/>
+      <stop offset="1" stop-color="#6E1B38"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A5B"/>
+      <stop offset="0.5" stop-color="#E8536A"/>
+      <stop offset="1" stop-color="#8E2342"/>
+    </linearGradient>
+    <radialGradient id="eye" cx="0.5" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#FFF1B8"/>
+      <stop offset="1" stop-color="#FFB020"/>
+    </radialGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <g id="wing">
+      <path d="M415 108 C330 68 200 68 70 118 C130 124 190 136 250 148 C310 150 370 142 415 140 Z" fill="url(#g1)" opacity="0.95"/>
+      <polygon points="70,118 130,132 45,190" fill="url(#g2)" opacity="0.92"/>
+      <polygon points="130,132 190,142 120,214" fill="url(#g1)" opacity="0.88"/>
+      <polygon points="190,142 250,150 195,228" fill="url(#g2)" opacity="0.92"/>
+      <polygon points="250,150 310,150 275,232" fill="url(#g1)" opacity="0.88"/>
+      <polygon points="310,150 370,145 350,222" fill="url(#g2)" opacity="0.92"/>
+      <polygon points="370,145 415,140 410,202" fill="url(#g1)" opacity="0.88"/>
+      <path d="M115 112 C190 98 285 98 400 124" stroke="#ffffff" stroke-opacity="0.28" stroke-width="2" fill="none"/>
+      <path d="M170 124 C240 112 320 112 405 132" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2" fill="none"/>
+    </g>
+  </defs>
+
+  <style>
+    .hawk { animation: float 5s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+    .name { font-family: 'JetBrains Mono','Courier New',monospace; }
+  </style>
+
+  <!-- sparkles -->
+  <g fill="#E8536A">
+    <circle cx="90" cy="50" r="2"><animate attributeName="opacity" values="0.1;1;0.1" dur="3s" repeatCount="indefinite"/></circle>
+    <circle cx="190" cy="30" r="1.5"><animate attributeName="opacity" values="1;0.1;1" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="320" cy="48" r="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="590" cy="40" r="2"><animate attributeName="opacity" values="1;0.1;1" dur="2.8s" repeatCount="indefinite"/></circle>
+    <circle cx="720" cy="28" r="1.5"><animate attributeName="opacity" values="0.1;1;0.1" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="58" r="2"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- hawk -->
+  <g class="hawk">
+    <use href="#wing" xlink:href="#wing"/>
+    <use href="#wing" xlink:href="#wing" transform="translate(900 0) scale(-1 1)"/>
+
+    <!-- head and chest -->
+    <path d="M450 48 C410 48 392 92 398 132 C404 176 430 214 450 244 C470 214 496 176 502 132 C508 92 490 48 450 48 Z" fill="url(#body)"/>
+    <!-- crest -->
+    <path d="M450 48 L438 68 L450 62 L462 68 Z" fill="#A8294A" opacity="0.7"/>
+    <!-- eye masks -->
+    <path d="M406 92 Q430 82 448 100 L448 118 Q424 120 406 104 Z" fill="#0d1117" opacity="0.55"/>
+    <path d="M494 92 Q470 82 452 100 L452 118 Q476 120 494 104 Z" fill="#0d1117" opacity="0.55"/>
+    <!-- eyes -->
+    <g filter="url(#glow)">
+      <ellipse cx="430" cy="101" rx="10" ry="6.5" transform="rotate(14 430 101)" fill="url(#eye)">
+        <animate attributeName="opacity" values="1;0.75;1" dur="3.5s" repeatCount="indefinite"/>
+      </ellipse>
+      <ellipse cx="470" cy="101" rx="10" ry="6.5" transform="rotate(-14 470 101)" fill="url(#eye)">
+        <animate attributeName="opacity" values="1;0.75;1" dur="3.5s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+    <circle cx="431" cy="102" r="3.2" fill="#0d1117"/>
+    <circle cx="469" cy="102" r="3.2" fill="#0d1117"/>
+    <circle cx="432.5" cy="100.5" r="1" fill="#ffffff"/>
+    <circle cx="467.5" cy="100.5" r="1" fill="#ffffff"/>
+    <!-- brow ridges -->
+    <path d="M408 90 L446 100" stroke="#0d1117" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+    <path d="M492 90 L454 100" stroke="#0d1117" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+    <!-- beak -->
+    <path d="M441 112 L459 112 L455 132 Q450 148 445 132 Z" fill="#FFB84D"/>
+    <path d="M450 112 L450 136" stroke="#C97A12" stroke-width="1.5" opacity="0.7"/>
+    <!-- chest chevrons -->
+    <g fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M428 152 L450 168 L472 152"/>
+      <path d="M432 172 L450 186 L468 172"/>
+      <path d="M437 192 L450 202 L463 192"/>
+    </g>
+  </g>
+
+  <!-- name over the hawk -->
+  <text class="name" x="450" y="206" text-anchor="middle" font-size="58" font-weight="800" letter-spacing="8" fill="#ffffff" stroke="#0d1117" stroke-width="7" stroke-linejoin="round" paint-order="stroke">ARIN DIXIT</text>
+
+  <text class="name" x="450" y="272" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="5" fill="#E8536A">AI / ML ENGINEER  ·  AGENT BUILDER</text>
+</svg>
