@@ -1,27 +1,13 @@
 <div align="center">
 
-<!-- FOX: pixel art made purely from coloured emoji squares. Transparent gaps, so it looks right on light and dark themes. -->
-<div align="center">
-&#12288;⬛&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;⬛&#12288;<br/>
-&#12288;🟧🟧&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;&#12288;🟧🟧&#12288;<br/>
-&#12288;🟧🟥🟧&#12288;&#12288;&#12288;&#12288;&#12288;🟧🟥🟧&#12288;<br/>
-&#12288;🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧&#12288;<br/>
-🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧🟧<br/>
-🟧🟧⬛🟧🟧🟧🟧🟧🟧🟧⬛🟧🟧<br/>
-🟧⬜🟧🟧🟧⬜⬜⬜🟧🟧🟧⬜🟧<br/>
-&#12288;⬜⬜🟧⬜⬜⬜⬜⬜🟧⬜⬜&#12288;<br/>
-&#12288;&#12288;⬜⬜⬜⬜⬛⬜⬜⬜⬜&#12288;&#12288;<br/>
-&#12288;&#12288;&#12288;⬜⬜⬜⬜⬜⬜⬜&#12288;&#12288;&#12288;<br/>
-&#12288;&#12288;&#12288;&#12288;&#12288;⬜⬜⬜&#12288;&#12288;&#12288;&#12288;&#12288;
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=transparent&color=E8536A&height=110&section=header&text=ARIN%20DIXIT&fontSize=60&fontColor=E8536A&fontAlignY=55&animation=twinkling" width="100%" alt="Arin Dixit"/>
+<!-- Hawk header: save header.svg in the ROOT of your ArinDixit06/ArinDixit06 repo, next to this README -->
+<img src="./header.svg" width="100%" alt="Arin Dixit - AI / ML Engineer and Agent Builder"/>
 
 <a href="https://github.com/ArinDixit06">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=800&color=E8536A&center=true&vCenter=true&width=780&height=45&lines=%F0%9F%A6%8A+clever+%C2%B7+quick+%C2%B7+always+building;AI+%2F+ML+Engineer+%C2%B7+Agent+Builder;Google+Cloud+Agentic+Premier+League+%E2%80%94+National+Champion;shipping+CLI+agents+to+npm;civic+tech+%C2%B7+LLM+orchestration+%C2%B7+full-stack" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=800&color=E8536A&center=true&vCenter=true&width=780&height=45&lines=%F0%9F%A6%85+sharp-eyed+%C2%B7+precise+%C2%B7+always+building;AI+%2F+ML+Engineer+%C2%B7+Agent+Builder;Google+Cloud+Agentic+Premier+League+%E2%80%94+National+Champion;shipping+CLI+agents+to+npm;civic+tech+%C2%B7+LLM+orchestration+%C2%B7+full-stack" alt="typing"/>
 </a>
 
-<sub><i>If I weren't human, I'd be a fox: curious, adaptable, fast on its feet, and best when it's solving something clever.</i></sub>
+<sub><i>If I weren't human, I'd be a hawk: sharp vision, patient focus, and a fast strike once the target is clear.</i></sub>
 
 <br/><br/>
 
@@ -59,7 +45,7 @@
 
 ```python
 class Arin:
-    spirit_animal = "🦊 fox"
+    spirit_animal = "🦅 hawk"
     role          = "3rd-year B.Tech CSE (AI/ML)"
     school        = "K.R. Mangalam University"
     based_in      = "Gurugram, India 🇮🇳"
@@ -254,7 +240,7 @@ A Flutter **Android overlay task app**: a floating dot bubble that expands into 
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60" alt="wave"/>
 
-### *Build things that matter. Ship them. Then make them better.* 🦊
+### *Build things that matter. Ship them. Then make them better.* 🦅
 
 </div>
 
